@@ -1,0 +1,258 @@
+html{
+    background-color: #1C1C1C;
+
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    width: 1169px;
+    margin: 0 auto;
+
+}
+.text-nav{
+    margin-top: 43.17px;
+    gap: 28px;
+} 
+nav{
+    background-image: url(./img/orqa\ fon.png);  
+    height: 886px;
+}
+button{
+    background-color: #F6762C;
+    color: #FFFFFF;
+    padding: 15px 36px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
+a{
+    color: #FFFFFF;
+    gap: 28px;
+}
+.nav2{
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+    width: 523px;
+    margin-left: 305px;
+    margin-top: 210px;
+    gap: 7px;
+}
+.nav-p{
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 100%;
+}
+.nav-h1{
+    font-size: 57.33px;
+    font-weight: 500;
+    line-height: 100%;
+    margin-bottom: 22px;
+}
+.nav-p2{
+    font-style: 18px;
+    font-weight: 400;
+    line-height: 100%;
+}
+.nav-btn{
+    margin-left: 305px;
+    margin-top: 35px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 13px;
+    background-color: #312F30;
+    color: #FFFFFF;
+    border-radius: 10px;
+    width: 263px;
+    height: 323px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin-top: 115px;
+    margin-bottom: 101px;
+    gap: 31px;
+
+}
+.card-h3{
+    margin-top: 28px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.card-p{
+    margin-bottom: 46px;
+    font-size: 16px;
+    font-weight: 400;
+    width: 263px;
+    padding-right: 5px;
+    padding-left: 5px;
+    color: #b4b3b3;
+}
+.box2{
+    display: flex;
+    justify-content: center;
+    gap: 158px;
+    background-color: #312F30;
+}
+.box-text{
+    width: 371px;
+    margin-top: 164px;
+    color: #FFFFFF;
+}
+.dollar{
+    display: flex;
+    gap: 10px;
+    margin-top: 13px;
+}
+.dollar-1{
+    color: #F6762C;
+}
+.dollar-2{
+    color: #f6762c5f;
+}
+.box2-h1{
+    margin-bottom:24px;
+}
+.m-card{
+    width: 555px;
+    height: 300px;
+    background-image: url(./img/m\ img1.png);
+    display: flex;
+    
+}
+.m-card-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #FFFFFF;
+    text-align: left;
+    margin-left: 290px;
+    width: 264px;
+    
+}
+.m-h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.m-p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: #888888;
+}
+.m-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.m-big-cards{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    margin-bottom: 146px;
+}
+.m-card2{
+    background-image: url(./img/mm\ img\ 3.png);
+}
+.m-card3{
+    background-image: url(./img/m\ img\ 2.png);
+}
+.m-card-text3{
+    margin-left: -1px;
+    margin-left: 30px;
+}
+.m-card4{
+    background-image: url(./img/m\ img\ 5.png);
+}
+.m-card-text4{
+    margin-left: -1px;
+    margin-left: 30px;
+}
+.box3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 194px;
+    gap: 118px;
+}
+.box3-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 368px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.box3-p{
+    margin-top: 37px;
+    margin-bottom: 22px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #a5a3a3;
+}
+.box3-h12{
+    font-size: 24px;
+    font-weight: 500;
+
+}
+.box3-p2{
+    font-size: 12px;
+    font-weight: 500;
+    color:  #a5a3a3;
+}
+.box4{
+    background-color: #312F30;
+    height: 170px;
+}
+.box4-text{
+    display: flex;
+    color: #FFFFFF;
+    justify-content: space-around;
+    padding-top: 61px;
+}
+.box4-h1{
+    padding-top: 15px;
+}
+.minbox{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: #FFFFFF;
+    align-items: self-start;
+    gap: 15px;
+}
+.minnbox{
+    display: flex;
+    gap: 10px;
+
+}
+.bigbox{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 86px;
+    margin-bottom: 140px;
+}
+.imj{
+    margin-left: -30px;
+}
+.minbox1{
+    margin-top: -30px;
+    gap: none;
+}
+.minbox-p{
+    color:  #a5a3a3;
+}
